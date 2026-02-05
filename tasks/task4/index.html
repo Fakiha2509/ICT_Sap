@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaifha Cafe</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-fluid">
+    <span class="navbar-brand fw-bold fs-4 ms-auto">☕ Kaifha Cafe</span>
+    <button class="btn btn-outline-primary ms-3" id="cartBtn">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </button>
+  </div>
+</nav>
+
+<div class="modal fade" id="cartModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header bg-light">
+        <h5 class="modal-title">Your Cart</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="cartItems">
+        <p>No items in cart.</p>
+      </div>
+      <div class="modal-footer d-flex justify-content-between">
+        <h6>Total: ₹<span id="cartTotal">0</span></h6>
+        <button class="btn btn-success" onclick="placeOrder()">Place Order</button>
+      </div>
+      <div id="orderConfirmation"></div>
+    </div>
+  </div>
+</div>
+
+<div class="container mt-4">
+  <h3 class="mb-4">Menu</h3>
+  <div class="row">
+
+    <div class="col-md-4">
+      <div class="card mb-3">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Cappuccino_at_Sightglass_Coffee.jpg" class="card-img-top menu-img">
+        <div class="card-body">
+          <h5 class="card-title">Cappuccino - ₹180</h5>
+          <p class="card-text">Espresso topped with frothy milk foam.</p>
+          <button class="btn btn-success" onclick="addToCart('Cappuccino',180)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card mb-3">
+        <img src="https://liliebakery.fr/wp-content/uploads/2023/10/Latte-macchiato-Lilie-Bakery-1024x1534.jpg" class="card-img-top menu-img">
+        <div class="card-body">
+          <h5 class="card-title">Latte - ₹150</h5>
+          <p class="card-text">Smooth espresso with steamed milk.</p>
+          <button class="btn btn-success" onclick="addToCart('Latte',150)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card mb-3">
+        <img src="https://www.everyday-delicious.com/wp-content/uploads/2021/05/caffee-mocha-kawa-mokka-everyday-delicious-1.jpg" class="card-img-top menu-img">
+        <div class="card-body">
+          <h5 class="card-title">Mocha - ₹200</h5>
+          <p class="card-text">Chocolate-flavored coffee with whipped cream.</p>
+          <button class="btn btn-success" onclick="addToCart('Mocha',200)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card mb-3">
+        <img src="https://www.sharmispassions.com/wp-content/uploads/2020/02/iced-coffee-recipe.jpg" class="card-img-top menu-img">
+        <div class="card-body">
+          <h5 class="card-title">Iced Coffee - ₹170</h5>
+          <p class="card-text">Chilled coffee served over ice.</p>
+          <button class="btn btn-success" onclick="addToCart('Iced Coffee',170)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card mb-3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDl8FNXaDbdP_f68fTe2Z5UeNYfQbto1JoNg&s" class="card-img-top menu-img">
+        <div class="card-body">
+          <h5 class="card-title">Green Tea - ₹100</h5>
+          <p class="card-text">Refreshing and healthy hot tea.</p>
+          <button class="btn btn-success" onclick="addToCart('Green Tea',100)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Kaifha Cafe | Crafted with ❤️ for coffee lovers</p>
+    <p>
+      <a href="#">Instagram</a> |
+      <a href="#">Facebook</a> |
+      <a href="#">Twitter</a>
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

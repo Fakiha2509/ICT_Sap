@@ -1,0 +1,72 @@
+body {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+h2, h3, h4 {
+  font-weight: 700;
+  color: #333;
+}
+
+.food-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.food-card:hover {
+  transform: scale(1.05);
+}
+
+.food-img {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.btn-primary {
+  background: #ff6f61;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #e85c50;
+}
+
+.btn-success {
+  background: #28a745;
+  border: none;
+}
+
+.btn-success:hover {
+  background: #218838;
+}
+
+#cartSection {
+  margin-top: 40px;
+  display: none;
+}
+
+#orderMessage {
+  font-size: 1.1rem;
+  background: #d4edda;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+}
